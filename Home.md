@@ -53,7 +53,7 @@ After launching scratch head up to the extension menu on the bottom left corner 
 
 ## How to build Scratch 3 application
 
-To build Scratch3 you will need to clone scratch-desktop repo. After cloning the repo establish the link to all modified modules by using `npm link <repo>`. For example to build scratch3 with changes made in scratch-gui do this
+To build Scratch3 you will need to clone `scratch-desktop` (repo)[https://github.com/LLK/scratch-desktop]. After cloning the repo establish the link to all modified modules by using `npm link <repo>`. For example to build scratch3 with changes made in scratch-gui do this
 
 `cd scratch-gui`
 `npm link`
