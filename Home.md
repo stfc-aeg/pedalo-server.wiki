@@ -50,3 +50,18 @@ When you have made an image you are happy with you can create an image of your O
 ## How to launch and use scratch3 and its extension
 
 After launching scratch head up to the extension menu on the bottom left corner and click on PEDALO extension. After doing that you should see PEDALO blocks appearing.
+
+## How to build Scratch 3 application
+
+To build Scratch3 you will need to clone scratch-desktop repo. After cloning the repo establish the link to all modified modules by using `npm link <repo>`. For example to build scratch3 with changes made in scratch-gui do this
+
+`cd scratch-gui`
+`npm link`
+`cd scratch-desktop`
+`npm link scratch-gui`
+
+After doing so the build can be started by `npm run dist`
+
+### Problems encountered
+
+When trying to build scratch 3 of Rpi there is an error which has been documented here https://github.com/LLK/scratch-desktop/issues/161
