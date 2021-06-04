@@ -53,7 +53,7 @@ After launching scratch head up to the extension menu on the bottom left corner 
 
 ## How to build Scratch 3 application
 
-To build Scratch3 you will need to clone `scratch-desktop` (repo)[https://github.com/LLK/scratch-desktop]. After cloning the repo establish the link to all modified modules by using `npm link <repo>`. For example to build scratch3 with changes made in scratch-gui do this
+To build Scratch3 you will need to clone scratch-desktop repo. After cloning the repo establish the link to all modified modules by using `npm link <repo>`. For example to build scratch3 with changes made in scratch-gui do this
 
 `cd scratch-gui`
 `npm link`
@@ -65,3 +65,14 @@ After doing so the build can be started by `npm run dist`
 ### Problems encountered
 
 When trying to build scratch 3 of Rpi there is an error which has been documented here https://github.com/LLK/scratch-desktop/issues/161
+
+### How scratch repos are related
+
+Scratch is very modular software and because of this it has many repos that needs to be linked together.
+
+The "main" repo is scratch-gui which is dependent on scratch-vm repo. Therefore if you want to see changes that were made in scratch-vm in scratch-gui you will need to link those changes by using
+`npm link`. Scratch-desktop is only used for building the final electron application. If you want your changes to be shown in scratch-desktop the first thing you will need to do is to link scratch-vm to scratch-gui and after link scratch-gui to scratch-desktop so the final chain looks like this: scratch-vm>>scratch-gui>>scratch-desktop
+
+### Supervisor D configuration
+
+Config for supervisorD can be found in pedalo-server repo under the name `supervisord.conf`
