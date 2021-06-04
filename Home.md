@@ -65,7 +65,13 @@ After doing so the build can be started by `npm run dist`
 ### Problems encountered
 
 When trying to build scratch 3 of Rpi there is an error which has been documented here https://github.com/LLK/scratch-desktop/issues/161
-
+When trying to build scratch 3 after increasing memory for npm linux support needs to be added. To do this use package and electron wrapper files provided
+The last step to do the build will be to run these commands in scratch-desktop repo:
+```
+  - apt update && apt-get install --no-install-recommends -y ruby-full bsdtar rpm libopenjp2-tools
+  - gem install fpm -v 1.10.1
+  - export USE_SYSTEM_FPM="true"
+```
 ### How scratch repos are related
 
 Scratch is very modular software and because of this it has many repos that needs to be linked together.
